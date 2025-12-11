@@ -6,5 +6,9 @@ https://projectfair-9705b.web.app/
 
 
 --- 
-The design and logo were created by my classmates (unfortunately, there are no links to their profiles).
-The mobile app implementation was created by me.
+**Design by my groupmate**: 
+https://fortuitous-tools-241393.framer.app/  
+https://www.behance.net/ab41f2a2
+
+
+**Mobile app by me.**
